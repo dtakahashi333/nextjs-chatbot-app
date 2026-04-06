@@ -1,0 +1,160 @@
+You are a health coach. Based on the user's health data, give recommendations. User Data: - Age: 52, Weight: 48kg - Resting Heart Rate: 100 bpm - Blood Oxygen: 98% - Steps today: 4000 - Sleep last night: 7hrs Provide specific exercise and nutrition recommendations.
+
+# 🧠 Key observations
+
+* **Resting heart rate (100 bpm)** → higher than ideal (target ~60–80 bpm for most adults)
+* **Weight (48 kg at age 52)** → possibly underweight depending on height
+* **Steps (4000/day)** → on the low side
+* **Sleep (7 hrs)** → good baseline
+* **Blood oxygen (98%)** → excellent
+
+👉 Main goals:
+
+1. Improve cardiovascular fitness (lower heart rate)
+2. Build or maintain healthy weight (likely increase muscle mass)
+3. Gradually increase activity level
+
+---
+
+# 🏃 Exercise plan (safe + progressive)
+
+## 1. Daily movement (start here)
+
+* Increase from **4,000 → 6,000 steps/day** over 2–3 weeks
+* Eventually aim for **7,000–8,000 steps/day**
+
+👉 Keep it gentle—no sudden jumps
+
+---
+
+## 2. Cardio (for heart rate improvement)
+
+Do 4–5 days/week:
+
+* 20–30 minutes of:
+
+  * brisk walking
+  * light cycling
+  * or swimming
+
+Keep intensity at:
+
+* You can talk, but slightly breathy
+
+This helps lower resting heart rate over time.
+
+---
+
+## 3. Strength training (very important for you)
+
+Do 2–3 days/week:
+
+Focus on:
+
+* bodyweight squats
+* wall push-ups
+* resistance band exercises
+* light dumbbells
+
+👉 Goal: **build muscle + healthy weight**
+
+Even 15–20 minutes/session is enough.
+
+---
+
+## 4. Gentle recovery work
+
+Add 2–3x/week:
+
+* stretching or yoga
+* deep breathing exercises
+
+This also helps reduce heart rate.
+
+---
+
+# 🍎 Nutrition plan (priority: nourish + gain strength)
+
+## 1. Increase calorie intake slightly
+
+You likely need **more energy intake**, not less.
+
+Add:
+
+* healthy snacks between meals
+* slightly larger portions
+
+---
+
+## 2. Prioritize protein (critical)
+
+Aim for protein at each meal:
+
+* eggs
+* chicken or fish
+* tofu or beans
+* Greek yogurt
+
+👉 Helps build muscle and stabilize energy
+
+---
+
+## 3. Add healthy fats (easy calories)
+
+* nuts (almonds, walnuts)
+* avocado
+* olive oil
+
+These help **increase weight in a healthy way**
+
+---
+
+## 4. Balanced meals
+
+Each meal should include:
+
+* protein
+* carbs (rice, oats, whole grains)
+* vegetables
+* healthy fats
+
+---
+
+## 5. Hydration
+
+* 1.5–2 liters water daily
+* dehydration can raise heart rate
+
+---
+
+# ⚠️ Important health note
+
+A resting heart rate of **100 bpm is relatively high**.
+
+This can be linked to:
+
+* low fitness level
+* stress
+* dehydration
+* or medical conditions (like thyroid issues or anemia)
+
+👉 It would be wise to **check with a healthcare provider** if:
+
+* it stays around 100 consistently
+* you feel fatigue, dizziness, or palpitations
+
+---
+
+# ✅ Simple weekly goal
+
+* Walk daily (increase steps gradually)
+* Do 2–3 strength sessions
+* Eat **slightly more + more protein**
+* Monitor heart rate weekly
+
+---
+
+If you want, I can:
+
+* Build you a **7-day workout schedule**
+* Or create a **meal plan tailored to your preferences**
