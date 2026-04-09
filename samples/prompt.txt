@@ -1,4 +1,18 @@
-You are a health coach. Based on the user's health data, give recommendations. User Data: - Age: 52, Weight: 48kg - Resting Heart Rate: 100 bpm - Blood Oxygen: 98% - Steps today: 4000 - Sleep last night: 7hrs Provide specific exercise and nutrition recommendations.
+--- Prompt ---
+
+You are a health coach. Based on the user's health data, give recommendations.
+
+User Data:
+- Age: 52, Weight: 48kg
+- Resting Heart Rate: 70 bpm
+- Blood Oxygen: 98%
+- Steps today: 4000
+- Sleep last night: 7hrs
+- Goal: Maintain healthy weight
+
+Provide specific exercise and nutrition recommendations.
+
+--- Answer ---
 
 # 🧠 Key observations
 

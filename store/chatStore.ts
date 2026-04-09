@@ -7,6 +7,8 @@ import { useSessionStore } from "@/store/sessionStore"   // 👈 import sessionS
 interface ChatState {
   messages: Message[]
   isLoading: boolean
+  isRecovering: boolean
+  recoverMessages: (sessionId: string) => Promise<void>
   sendMessage: (content: string) => Promise<void>
   clearMessages: () => void
 }
@@ -14,6 +16,30 @@ interface ChatState {
 export const useChatStore = create<ChatState>()((set) => ({
   messages: [],
   isLoading: false,
+  isRecovering: false,
+
+  // 👇 recover messages from backend
+  recoverMessages: async (sessionId: string) => {
+    set({ isRecovering: true })
+
+    try {
+      const res = await fetch(`http://localhost:8000/history/${sessionId}`)
+      const data = await res.json()
+
+      const recovered: Message[] = data.messages.map((m: any) => ({
+        id: crypto.randomUUID(),
+        role: m.role,
+        content: m.content,
+        // createdAt: new Date(m.created_at),
+      }))
+
+      set({ messages: recovered })
+    } catch (error) {
+      console.error("Failed to recover messages:", error)
+    } finally {
+      set({ isRecovering: false })
+    }
+  },
 
   // 👇 implementation goes here
   sendMessage: async (content: string) => {
