@@ -53,7 +53,7 @@ export default function ChatInput({ onSend, isLoading }: Props) {
         <button
           onClick={handleSend}
           disabled={!input.trim() || isLoading}
-          className="w-8 h-8 bg-indigo-500 hover:bg-indigo-600 disabled:bg-gray-300 text-white rounded-full flex items-center justify-center transition-colors shrink-0"
+          className="w-5 h-5 bg-indigo-500 hover:bg-indigo-600 disabled:bg-gray-300 text-white rounded-full flex items-center justify-center transition-colors shrink-0"
         >
           ↑
         </button>

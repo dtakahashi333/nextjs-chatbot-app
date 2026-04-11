@@ -30,11 +30,6 @@ export default function ChatWindow() {
 
   return (
     <div className="flex flex-col h-full max-w-3xl mx-auto w-full">
-      <div className="px-6 py-4 border-b border-gray-200 bg-white">
-        <h1 style={{ fontFamily: "var(--font-playfair)" }} className="text-2xl text-gray-800">
-          My Chatbot
-        </h1>
-      </div>
       <MessageList messages={messages} isLoading={isLoading} />
       <ChatInput onSend={sendMessage} isLoading={isLoading} />
     </div>
